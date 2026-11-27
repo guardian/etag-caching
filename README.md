@@ -18,6 +18,7 @@ To make use of this as a client, you need an `ETagCache` - one where the latest 
 content sent by the service, for an in-memory cache it's usually optimal to store a _parsed_ representation of the data - to save having
 to parse the data multiple times. Consequently, `ETagCache` has a `Loader` that holds the two concerns of *fetching* & *parsing*.
 
+
 ### Usage
 
 The main API entry point is the `com.gu.etagcaching.ETagCache` class.
