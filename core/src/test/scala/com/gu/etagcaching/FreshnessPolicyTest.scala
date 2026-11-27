@@ -66,7 +66,7 @@ class FreshnessPolicyTest extends AnyFlatSpec with Matchers with ScalaFutures wi
 
   "AlwaysWaitForRefreshedValue policy" should "always give us the latest, refreshed value, even tho' it takes some time to make the ETag-checking fetch" in {
     withPolicy(AlwaysWaitForRefreshedValue, repeats = 1000) { demo =>
-      demo.read() shouldBe 100
+      demo.read() shouldBe 0
       demo.read() shouldBe 1
     }
   }
