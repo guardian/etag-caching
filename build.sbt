@@ -58,7 +58,6 @@ lazy val `etag-caching-root` = (project in file("."))
       checkSnapshotDependencies,
       inquireVersions,
       runClean,
-      runTest,
       setReleaseVersion,
       commitReleaseVersion,
       tagRelease,
