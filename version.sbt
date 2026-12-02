@@ -1,1 +1,1 @@
-ThisBuild / version := "19.0.3-SNAPSHOT"
+ThisBuild / version := "19.0.3-PREVIEW.APPX-5632.2026-12-02T1513.be01ed99"
